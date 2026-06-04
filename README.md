@@ -1,7 +1,9 @@
 # OpenMP Parallel Sum
 
 ## Anggota
-- Muhammad Panji
+- Aulia Suci Firmadhani
+- Saskya Angeline Yunina Kristy
+- Raihana Ayla Azzahra
 
 ## Deskripsi
 Program menggunakan OpenMP untuk mempercepat proses penjumlahan angka menggunakan parallel computing.
